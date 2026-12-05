@@ -1,0 +1,73 @@
+
+# ==============================
+# Terraform Files
+# ==============================
+
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+*.tfvars
+*.tfvars.json
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Allow example configuration files
+!*.tfvars.example
+
+# ==============================
+# AWS Credentials
+# ==============================
+
+.aws/
+credentials
+credentials.csv
+
+# ==============================
+# SSH Keys
+# ==============================
+
+*.pem
+*.ppk
+*.key
+id_rsa
+id_ed25519
+ewb-temp-key
+ewb-temp-key.pub
+
+# ==============================
+# Environment Variables
+# ==============================
+
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Logs and Temporary Files
+# ==============================
+
+*.log
+*.tmp
+*.bak
+
+# ==============================
+# IDE and Editor Files
+# ==============================
+
+.vscode/
+.idea/
+*.swp
+
+# ==============================
+# Operating System Files
+# ==============================
+
+.DS_Store
+Thumbs.db
+Desktop.ini
