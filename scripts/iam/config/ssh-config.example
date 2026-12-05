@@ -1,0 +1,33 @@
+
+# Project: Secure Multi-VPC Architecture
+# Purpose: SSH access through a Bastion Host
+# Replace placeholders before use
+
+# Bastion Host - Public Subnet
+Host ewb-bastion
+    HostName BASTION_PUBLIC_IP
+    User ec2-user
+    IdentityFile ~/.ssh/ewb-lab.pem
+    IdentitiesOnly yes
+    Port 22
+    ConnectTimeout 10
+
+# App-A - Private Subnet in VPC A
+Host ewb-app-a
+    HostName 10.10.2.10
+    User ec2-user
+    IdentityFile ~/.ssh/ewb-lab.pem
+    IdentitiesOnly yes
+    ProxyJump ewb-bastion
+    Port 22
+    ConnectTimeout 10
+
+# App-B - Private Subnet in VPC B
+Host ewb-app-b
+    HostName 10.20.1.26
+    User ec2-user
+    IdentityFile ~/.ssh/ewb-lab.pem
+    IdentitiesOnly yes
+    ProxyJump ewb-bastion
+    Port 22
+    ConnectTimeout 10
