@@ -1,0 +1,22 @@
+
+# Project: Secure Multi-VPC Architecture
+# Purpose: Example Terraform configuration
+#
+# Copy this file to terraform.tfvars before use.
+# Replace example values with your own configuration.
+
+# AWS Region
+aws_region = "us-east-1"
+
+# Availability Zone
+availability_zone = "us-east-1a"
+
+# EC2 Instance Type
+instance_type = "t3.micro"
+
+# Existing AWS EC2 Key Pair Name
+key_name = "your-key-pair-name"
+
+# Trusted Public IPv4 Address
+# Replace this example IP with your own public IP.
+allowed_ssh_cidr = "203.0.113.10/32"
